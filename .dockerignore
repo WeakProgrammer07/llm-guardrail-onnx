@@ -1,0 +1,22 @@
+.git/
+.github/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.env
+
+# Exclude training data, raw/processed splits, docs, UI, and tests from serving image
+data/
+docs/
+tests/
+ui/
+scripts/
+
+# Exclude heavy training/baseline artifacts; keep INT8 ONNX, tokenizer, and calibration.json
+artifacts/*
+!artifacts/minilm_int8.onnx
+!artifacts/tokenizer*
+!artifacts/calibration.json
